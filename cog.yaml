@@ -25,4 +25,4 @@ build:
   run:
     - pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cu101/torch1.8/index.html
 
-predict: "predict.py:Predictor"
+# predict: "predict.py:Predictor"  # TODO: create predict.py

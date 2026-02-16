@@ -37,7 +37,7 @@ def build_custom_optimizer(cfg: CfgNode, model: torch.nn.Module) -> torch.optim.
             lr = lr * cfg.SOLVER.BACKBONE_MULTIPLIER
         if match_name_keywords(key, custom_multiplier_name):
             lr = lr * cfg.SOLVER.CUSTOM_MULTIPLIER
-            print('Costum LR', key, lr)
+            print('Custom LR', key, lr)
         param = {"params": [value], "lr": lr}
         if optimizer_type != 'ADAMW':
             param['weight_decay'] = weight_decay
